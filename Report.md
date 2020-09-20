@@ -1,7 +1,5 @@
 # helloMVC
-***
 ## Features
-***
 ### 회원가입
 1. go to register page를 누르면 회원가입 페이지로 들어갑니다.
 2. 아이디, 비밀번호, 이름, 성별, 이메일을 입력한 후 register버튼을 누릅니다.
